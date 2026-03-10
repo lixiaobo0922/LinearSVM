@@ -25,7 +25,7 @@ module tb_linear_svm_classifier;
         .o_class(o_class)
     );
 
-    always #5 clk = ~clk;
+    always #5 clk = ~clk; 
 
     initial begin
         clk = 0; rst_n = 0; i_valid = 0; i_features_flat = 0;
